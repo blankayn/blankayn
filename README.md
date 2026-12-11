@@ -81,7 +81,7 @@ I enjoy building useful, creative software—from mobile apps and camera-based t
       <a href="https://github.com/blankayn/MirrorCam">Explore the project →</a>
     </td>
     <td valign="top" width="50%">
-      <a href="https://github.com/blankayn/freeBoothkdm"><img src="./assets/card-freebooth.png" width="100%" alt="freeBoothkdm project card" /></a>
+      <a href="https://github.com/blankayn/freeBoothkdm"><img src="./assets/card-freebooth.png" width="100%" alt="Make a Moment project card" /></a>
       <p>A free online photobooth—a web project built around a simple, playful camera experience.</p>
       <a href="https://github.com/blankayn/freeBoothkdm">Explore the project →</a>
     </td>
